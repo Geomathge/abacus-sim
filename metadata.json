@@ -1,0 +1,6 @@
+{
+  "name": "ინტერაქტიული მათემატიკური დაფა",
+  "description": "საგანმანათლებლო პლატფორმა ბავშვებისთვის შეკრებისა და აბაკუსის ვიზუალური შესწავლისთვის.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
